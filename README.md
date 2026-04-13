@@ -35,6 +35,14 @@ a machine learning model to an executive Tableau dashboard.
 
 ## Project Structure
 
+```
+├── churn_analysis.ipynb      # Full Python notebook — EDA + ML model
+├── churn_predictions.csv     # Model output — all customers scored
+├── churn_dashboard.twbx      # Tableau workbook (open in Tableau Desktop)
+├── churn_analysis.png        # EDA charts
+├── feature_importance.png    # Top 10 churn drivers chart
+└── WA_Fn-UseC_-Telco-Customer-Churn.csv  # Raw dataset
+```
 
 ---
 
