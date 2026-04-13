@@ -10,7 +10,7 @@
 
 ## What this project does
 
-End-to-end customer churn analysis for a telecom company — from raw data to
+End-to-end customer churn analysis for a telecom company, from raw data to
 a machine learning model to an executive Tableau dashboard.
 
 **Headline results:**
